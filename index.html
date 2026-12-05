@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101012">
+  <meta name="description" content="ЗУБЫ — демонстрационный сайт стоматологии."><meta name="robots" content="noindex, nofollow">
+  <title>ЗУБЫ — демо сайта стоматологии</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#" aria-label="ЗУБЫ — на главную"><img src="./mark.svg" width="32" height="32" alt="">ЗУБЫ<span>.</span></a>
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="#services">Услуги</a>
+        <a href="#technologies">Технологии</a>
+        <a href="#night">Ночной приём</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <a class="button header-cta" href="#booking">Записаться</a>
+      <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <p class="shell demo-label">Демо сайта стоматологии</p>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell">
+        <div class="hero-stage">
+          <h1 id="hero-title"><span>Лечим зубы.</span><span>Даже ночью</span></h1>
+          <div class="hero-object"><img src="./tooth.png" alt="" width="920" height="920" fetchpriority="high"></div>
+          <a class="lab-card" href="#technologies">
+            <img src="./microscope.jpg" alt="" width="540" height="318">
+            <span>Лечение под микроскопом</span>
+          </a>
+          <ul class="hero-perks">
+            <li>Лечение во сне</li>
+            <li>3D-сканирование</li>
+            <li>Своя лаборатория</li>
+          </ul>
+        </div>
+        <div class="bento">
+          <div class="intro-card"><p>Пока врач работает, можно смотреть сериал или слушать свой плейлист.</p></div>
+          <button class="night-card tile" id="night" type="button" data-dialog="night-dialog">
+            <strong>Ночной приём</strong>
+            <span class="tile-note">С острой болью до <time>06:00</time></span>
+            <svg class="night-symbol" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M56 39A25 25 0 1 1 25 8a23 23 0 0 0 31 31Z"/></svg>
+          </button>
+          <button class="branch-card tile" type="button" data-dialog="branch-dialog">
+            <span class="tile-note">Выбрать филиал</span>
+            <strong>24/7</strong>
+            <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section shell" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Услуги</h2>
+      <div class="service-grid">
+        <div class="service-list" aria-label="Выберите услугу">
+          <button class="service active" data-service="hygiene" type="button" aria-pressed="true" aria-controls="service-detail">Гигиена</button>
+          <button class="service" data-service="veneers" type="button" aria-pressed="false" aria-controls="service-detail">Виниры</button>
+          <button class="service" data-service="implants" type="button" aria-pressed="false" aria-controls="service-detail">Имплантация</button>
+          <button class="service" data-service="aligners" type="button" aria-pressed="false" aria-controls="service-detail">Элайнеры</button>
+        </div>
+        <article class="service-detail" id="service-detail" data-tone="mint">
+          <div aria-live="polite">
+            <h3 id="service-name">Гигиена</h3>
+            <p id="service-copy">Удаляем налёт и камень, полируем зубы. После чистки подскажем, как ухаживать за ними дома.</p>
+            <p class="price" id="service-price">от 6 500 ₽</p>
+          </div>
+          <p class="price-note">Цена для примера</p>
+          <a class="button dark-button" href="#booking" id="service-book">Перейти к записи</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="technologies section" id="technologies" aria-labelledby="tech-title">
+      <div class="shell tech-grid">
+        <img src="./microscope.jpg" alt="Стоматологический микроскоп с мятной подсветкой" width="540" height="318" loading="lazy">
+        <div class="tech-copy">
+          <h2 id="tech-title">Как лечим</h2>
+          <dl>
+            <div><dt>Микроскоп</dt><dd>Врач видит под увеличением то, что трудно разглядеть глазом, например тонкие каналы зуба.</dd></div>
+            <div><dt>3D-сканер</dt><dd>Делаем цифровой слепок. Его можно сразу посмотреть на экране.</dd></div>
+            <div><dt>Своя лаборатория</dt><dd>Врач и зубной техник вместе подбирают форму и цвет коронки.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="comfort section shell" aria-labelledby="comfort-title">
+      <h2 id="comfort-title">В кресле</h2>
+      <div class="comfort-grid">
+        <article class="comfort-card comfort-mint">
+          <svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M17 56V46a31 31 0 0 1 62 0v10M17 54h8a7 7 0 0 1 7 7v11a7 7 0 0 1-7 7h-3a7 7 0 0 1-7-7V56a2 2 0 0 1 2-2Zm62 0h-8a7 7 0 0 0-7 7v11a7 7 0 0 0 7 7h3a7 7 0 0 0 7-7V56a2 2 0 0 0-2-2Z"/><path d="M39 59v10m9-14v18m9-14v10"/></svg>
+          <h3>Наушники</h3><p>Шумоподавление приглушает звук инструментов. Можно включить свою музыку.</p>
+        </article>
+        <article class="comfort-card comfort-coral">
+          <svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="14" y="24" width="68" height="48" rx="8"/><path d="m43 38 16 10-16 10zM40 80h16"/></svg>
+          <h3>Кино на потолке</h3><p>Фильм или сериал выбираете вы. Экран прямо над креслом.</p>
+        </article>
+        <article class="comfort-card comfort-lilac">
+          <svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M70 63A32 32 0 0 1 36 22a32 32 0 1 0 34 41Z"/></svg>
+          <h3>Седация</h3><p>Если в кресле тревожно, спросите врача, подойдёт ли вам седация.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="shell faq-grid">
+        <h2 id="faq-title">Частые вопросы</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Можно приехать с острой болью ночью?</summary>
+            <p>Да, ночной приём с острой болью открыт до 06:00. В форме записи выберите «Ночной приём».</p>
+          </details>
+          <details>
+            <summary>Как узнать стоимость лечения?</summary>
+            <p>Цены в разделе «Услуги» приведены для примера. На консультации можно обсудить план лечения и уточнить его стоимость.</p>
+          </details>
+          <details>
+            <summary>Что выбрать, если я не знаю, какая услуга нужна?</summary>
+            <p>Выберите «Консультация». На приёме можно рассказать, что вас беспокоит, и обсудить с врачом, с чего начать.</p>
+          </details>
+          <details>
+            <summary>Можно сделать цифровой слепок?</summary>
+            <p>Да. Снимаем слепок 3D-сканером и можем сразу показать его на экране.</p>
+          </details>
+          <details>
+            <summary>Что делать, если я боюсь звука бормашины?</summary>
+            <p>Попросите наушники с шумоподавлением. В них можно включить свою музыку, чтобы звуки инструментов были тише.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking section" id="booking" aria-labelledby="booking-title">
+      <div class="shell booking-grid">
+        <div>
+          <h2 id="booking-title">Запись на приём</h2>
+          <p class="booking-lead" id="form-note">Демо-форма. Можно проверить номер, заявка не отправится.</p>
+          <p class="branch-selection" id="branch-selection" hidden></p>
+        </div>
+        <form id="booking-form">
+          <fieldset>
+            <legend>Услуга</legend>
+            <div class="tags">
+              <label><input type="radio" name="service" value="consultation" checked><span>Консультация</span></label>
+              <label><input type="radio" name="service" value="hygiene"><span>Гигиена</span></label>
+              <label><input type="radio" name="service" value="veneers"><span>Виниры</span></label>
+              <label><input type="radio" name="service" value="implants"><span>Имплантация</span></label>
+              <label><input type="radio" name="service" value="aligners"><span>Элайнеры</span></label>
+              <label><input type="radio" name="service" value="night"><span>Ночной приём</span></label>
+            </div>
+          </fieldset>
+          <label class="phone-label" for="phone">Номер телефона</label>
+          <div class="phone-row">
+            <input id="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" aria-describedby="form-note form-status" maxlength="24" required>
+            <button type="submit" class="button">Проверить номер</button>
+          </div>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell footer-inner">
+    <a class="brand" href="#" aria-label="ЗУБЫ — на главную"><img src="./mark.svg" width="32" height="32" alt="">ЗУБЫ<span>.</span></a>
+    <a class="back-top" href="#">Наверх</a>
+  </div></footer>
+
+  <dialog id="night-dialog" aria-labelledby="night-title">
+    <form method="dialog" class="dialog-close"><button type="submit" aria-label="Закрыть" autofocus>×</button></form>
+    <h2 id="night-title">Ночной приём</h2>
+    <p>Принимаем с острой болью до 06:00.</p>
+    <a href="#booking" class="button" data-pick-service="night">Перейти к записи</a>
+  </dialog>
+  <dialog id="branch-dialog" aria-labelledby="branch-title">
+    <form method="dialog" class="dialog-close"><button type="submit" aria-label="Закрыть" autofocus>×</button></form>
+    <h2 id="branch-title">Выберите филиал</h2>
+    <p>Филиалы для примера.</p>
+    <div class="branch-options">
+      <a href="#booking" data-branch="Центральный">Центральный</a>
+      <a href="#booking" data-branch="Северный">Северный</a>
+    </div>
+  </dialog>
+</body>
+</html>
